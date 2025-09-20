@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical" android:padding="16dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Nhập hồ sơ học sinh" android:textStyle="bold" android:textSize="16sp"/>
+
+        <EditText android:id="@+id/edtHoTen103"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Họ và tên"/>
+
+        <EditText android:id="@+id/edtNgaySinh103"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Ngày sinh (dd/MM/yyyy)"/>
+
+        <EditText android:id="@+id/edtQueQuan103"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Quê quán"/>
+
+        <EditText android:id="@+id/edtLop103"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Lớp (vd: 10A1)"/>
+
+        <EditText android:id="@+id/edtKhoaHoc103"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Khóa học"/>
+
+        <EditText android:id="@+id/edtKyHoc103"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Kỳ học"/>
+
+        <Button android:id="@+id/btnThem103"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Thêm hồ sơ"/>
+
+        <View android:layout_width="match_parent" android:layout_height="12dp"/>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent" android:layout_height="wrap_content">
+
+            <Button android:id="@+id/btnLoc1985TN103"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Sinh 1985 &amp; Thái Nguyên"/>
+
+            <EditText android:id="@+id/edtLopLoc103"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:hint="Lớp cần lọc (vd: 10A1)"/>
+            <Button android:id="@+id/btnLocLop103"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Lọc lớp"/>
+        </LinearLayout>
+
+        <Button android:id="@+id/btnAll103"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Hiển thị tất cả"/>
+
+        <TextView android:id="@+id/tvTieuDe103"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:paddingTop="8dp" android:text="Danh sách"/>
+
+        <ListView
+            android:id="@+id/lvHS103"
+            android:layout_width="match_parent" android:layout_height="320dp"
+            android:dividerHeight="8dp"/>
+    </LinearLayout>
+</ScrollView>
